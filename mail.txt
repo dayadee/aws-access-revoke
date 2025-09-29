@@ -1,14 +1,27 @@
-		1. Subject: Action Required: Revocation of AWS ACR Account Access
-		2. Body
-				Team,As part of a mandatory security audit and to complete the PLACE self-inspection, we are revoking AWS access for all non-ACR members from the ACR AWS accounts. This action is necessary to ensure strict compliance with our security policies .Our records indicate that you currently have access to one or more ACR AWS accounts. If you believe this access is still required for your role, you must provide a valid business justification within [X days, e.g., 5 business days] of receiving this email. Please respond directly to this email with your justification, including:
-				• Business need: A clear explanation of why you require access.
-				• Duration: How long you expect to need this access.
-				Timeline:
-				• Notification Sent: [Date]
-				• Justification Due: [Date + X business days]
-				• Access Revocation: [Date + X+Y business days, e.g., 2 business days after justification due]
-				If we do not receive a response by the deadline, your access will be automatically revoked. We appreciate your cooperation in maintaining the security and compliance of our AWS environment.Best regards,
-[Your Name/Team Name]
+Subject: Action Required: Revocation of AWS ACR Account Access
 
-AWS ACCOUNT : 833376745199
-PROJECT : ACR/SMARTTVDATA
+Body:
+
+Team,
+
+As part of a mandatory security audit and to complete the PLACE self-inspection, we are revoking AWS access for all non-ACR members from the ACR AWS accounts. This action is necessary to ensure strict compliance with our security policies.
+
+Our records indicate that you currently have access to the following AWS account and project:
+	•	AWS Account: 833376745199
+	•	Project: ACR/SMARTTVDATA
+
+If you believe this access is still required for your role, you must provide a valid business justification within 5 business days of receiving this email.
+
+When responding, please include:
+	•	Business need: A clear explanation of why you require access.
+	•	Duration: How long you expect to need this access.
+
+Timeline:
+	•	Notification Sent: 29-Sep-2025
+	•	Justification Due: 06-Oct-2025 (5 business days)
+	•	Access Revocation: 08-Oct-2025 (2 business days after justification due)
+
+If we do not receive a response by the deadline, your access will be automatically revoked. We appreciate your cooperation in maintaining the security and compliance of our AWS environment.
+
+Best regards,
+[Your Name / Team Name]
